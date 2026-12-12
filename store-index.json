@@ -59,14 +59,6 @@
           "sha256": "c0a5e8f54f7cfd5f2153a72d1ad6ff6c430c21713f362aad2dc4effe43e2c3ee",
           "size": 113660,
           "notes": "CAN monitor with the Campaign tab: grouped step list, per-step markers, campaign report (cand --mode campaign)."
-        },
-        {
-          "version": "2026-12-12",
-          "date": "2026-12-12",
-          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/cand.zip",
-          "sha256": "89080952a7d7a33f4d6ad77a6880353c93cf09dde070e9090df5ec5fbf3bd3e2",
-          "size": 107428,
-          "notes": "CAN monitor: signals, frames and live trace."
         }
       ]
     },
@@ -116,14 +108,6 @@
           "sha256": "c443168add01a2873eb77c64ea904d81a79ee95b9e6400f2444833ee0d6b4cf8",
           "size": 575152,
           "notes": "SINON payload.sh entry added (USB/SINON bootstrap shim); self-update safe daemon install."
-        },
-        {
-          "version": "2026-12-12",
-          "date": "2026-12-12",
-          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher.zip",
-          "sha256": "525371a6703c7ccaba1421c487d2e03f2092746295cca10c08e7f8ab5a141de4",
-          "size": 574662,
-          "notes": "USB bootstrap + store self-update: hub, App Store page and store daemon."
         }
       ]
     },
@@ -161,14 +145,6 @@
           "sha256": "a419b278f7064e8996a2459d65689240793c3eeb1ddff0fe1d7543a2224fbcd2",
           "size": 759820,
           "notes": "Fastboot Tier 1: Qt V4 JIT on, AppLauncher group config, async home pages. Reversible via restore."
-        },
-        {
-          "version": "2026-12-12",
-          "date": "2026-12-12",
-          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks.zip",
-          "sha256": "a419b278f7064e8996a2459d65689240793c3eeb1ddff0fe1d7543a2224fbcd2",
-          "size": 759820,
-          "notes": "Tweaks with fastboot (Tier 1): Qt V4 JIT on, AppLauncher group config, async home pages. Reversible via restore."
         }
       ]
     },
@@ -198,14 +174,6 @@
           "sha256": "d47af2a1c388cb9cec645df1434b11cfa47de85f86d2616c02ed792e8f8dde68",
           "size": 1248209,
           "notes": "SINON payload.sh entry added; Wi-Fi client/AP + SSH, Wireless AA entry points."
-        },
-        {
-          "version": "2026-12-12",
-          "date": "2026-12-12",
-          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi.zip",
-          "sha256": "312df3d968c7b34e6c267317c0fbaf9b433edf48abde82e4a4bb7e849339890b",
-          "size": 1247679,
-          "notes": "Wi-Fi client/AP with SSH on 2222; Wireless Android Auto entry points in the Projection page (needs the aa package too)."
         }
       ]
     },
@@ -226,14 +194,6 @@
           "sha256": "1b90a88786d3916a6ba48d2b2c3e5b874deeb7a3c6be50dbb6c36de2ada203e0",
           "size": 65011,
           "notes": "SINON payload.sh entry added; dormant AA bootstrap, arm with aa_arm."
-        },
-        {
-          "version": "2026-12-12",
-          "date": "2026-12-12",
-          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/aa.zip",
-          "sha256": "c0aa151616de182c569200bf33abb84b9af4b9c78216347c7a66ccf2ac1c50ff",
-          "size": 64521,
-          "notes": "Dormant AA Bluetooth bootstrap payload; arm with the aa_arm marker per docs/30."
         }
       ]
     }
