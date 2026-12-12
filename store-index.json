@@ -95,11 +95,20 @@
       "title": "SCOURGE Launcher",
       "detail": "App hub + App Store daemon",
       "page": "AppStorePage.qml",
-      "version": "2026-12-12.2",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher.zip",
-      "sha256": "c443168add01a2873eb77c64ea904d81a79ee95b9e6400f2444833ee0d6b4cf8",
-      "size": 575152,
+      "icon": "file:///app/share/AppHomeScreen/launcher/store_icon_n.png",
+      "version": "2026-12-12.3",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher-2026-12-12.3.zip",
+      "sha256": "ee19ce03d13f182a16b0a3e4e123b595f7cc733f321bb149628f754da2c84823",
+      "size": 578666,
       "releases": [
+        {
+          "version": "2026-12-12.3",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher-2026-12-12.3.zip",
+          "sha256": "ee19ce03d13f182a16b0a3e4e123b595f7cc733f321bb149628f754da2c84823",
+          "size": 578666,
+          "notes": "Design refresh: STheme v2 tokens (rounder cards, larger type) reach the hub and tiles."
+        },
         {
           "version": "2026-12-12.2",
           "date": "2026-12-12",
@@ -124,11 +133,19 @@
       "detail": "Settings & tweaks",
       "page": "TweaksPage.qml",
       "icon": "file:///app/share/AppHomeScreen/tweaks/tweaks_icon_n.png",
-      "version": "2026-12-12.3",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.3.zip",
-      "sha256": "ca9edbc38ece5489e8e0014401a207c59544e4cb108b8498bdb1fd5d6aea8cee",
-      "size": 1236734,
+      "version": "2026-12-12.4",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.4.zip",
+      "sha256": "78b3e70d7ef8f526d766584ec616edda48c33814f3d0ec573478f907be6046ec",
+      "size": 1236798,
       "releases": [
+        {
+          "version": "2026-12-12.4",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.4.zip",
+          "sha256": "78b3e70d7ef8f526d766584ec616edda48c33814f3d0ec573478f907be6046ec",
+          "size": 1236798,
+          "notes": "Design refresh (STheme tokens, larger type/buttons) + fastboot toggle fix (remount guard, config backup). Fastboot Tier 1 included."
+        },
         {
           "version": "2026-12-12.3",
           "date": "2026-12-12",
@@ -160,11 +177,20 @@
       "title": "Wi-Fi",
       "detail": "Client · AP · CarPlay radio",
       "page": "WifiPage.qml",
-      "version": "2026-12-12.2",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi.zip",
-      "sha256": "d47af2a1c388cb9cec645df1434b11cfa47de85f86d2616c02ed792e8f8dde68",
-      "size": 1248209,
+      "icon": "file:///app/share/AppHomeScreen/wifi/wifi_icon_n.png",
+      "version": "2026-12-12.3",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi-2026-12-12.3.zip",
+      "sha256": "85cf37b7c730d616f50947f2e1965e8e8a11a9560667d490e3c2a0f8f1cc2f75",
+      "size": 1248408,
       "releases": [
+        {
+          "version": "2026-12-12.3",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi-2026-12-12.3.zip",
+          "sha256": "85cf37b7c730d616f50947f2e1965e8e8a11a9560667d490e3c2a0f8f1cc2f75",
+          "size": 1248408,
+          "notes": "Design refresh: hero Home tab, task-ordered tabs, STheme tokens throughout."
+        },
         {
           "version": "2026-12-12.2",
           "date": "2026-12-12",
