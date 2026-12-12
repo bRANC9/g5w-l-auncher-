@@ -58,3 +58,7 @@ App Store tile manifest. Nothing is compiled on the car.
 
 See packages/launcher/STORE.md for the daemon API, index format and trust
 model.
+
+## Registration guide
+
+See REGISTERING.md in this repository for the step-by-step registration workflow (build, publish, index PR, review checklist).

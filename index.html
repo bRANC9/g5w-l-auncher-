@@ -65,7 +65,7 @@ fetch("store-index.json").then(function(r) { return r.json(); }).then(function(i
     card.querySelector("h2").textContent = p.title || p.id;
     card.querySelector(".detail").textContent = p.detail || "";
     card.querySelector(".chip").textContent = "v" + (p.version || "?");
-    card.querySelector(".sz").textContent = fmtSize(p.size);
+    card.querySelector(".sz").textContent = fmtSize(p.size) + (p.releases && p.releases.length > 1 ? " · " + p.releases.length + " releases" : "");
     card.querySelector("code").textContent = sha;
     var a = document.createElement("a");
     a.className = "btn" + (ok ? "" : " disabled");
