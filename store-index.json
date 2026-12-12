@@ -1,0 +1,69 @@
+{
+  "generated": "2026-12-12",
+  "note": "Placeholder digests: publish each zip (see README) and fill sha256/size with make_store_index.py before installs work.",
+  "packages": [
+    {
+      "id": "launcher",
+      "title": "SCOURGE Launcher",
+      "detail": "App hub + App Store daemon",
+      "version": "2026-12-12",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 0
+    },
+    {
+      "id": "wifi",
+      "title": "Wi-Fi",
+      "detail": "Client \u00b7 AP \u00b7 CarPlay radio",
+      "version": "2026-12-12",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 0
+    },
+    {
+      "id": "battery",
+      "title": "Battery",
+      "detail": "EV \u00b7 preconditioning \u00b7 charge door",
+      "version": "2026-12-12",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/battery.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 0
+    },
+    {
+      "id": "tweaks",
+      "title": "Tweaks",
+      "detail": "Settings & tweaks",
+      "version": "2026-12-12",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 0
+    },
+    {
+      "id": "ambient",
+      "title": "Ambient",
+      "detail": "Reactive ambient light",
+      "version": "2026-12-12",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/ambient.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 0
+    },
+    {
+      "id": "fake-engine",
+      "title": "Fake Engine",
+      "detail": "Parked engine sound",
+      "version": "2026-12-12",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/fake-engine.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 0
+    },
+    {
+      "id": "cand",
+      "title": "CAN monitor",
+      "detail": "Signals \u00b7 frames \u00b7 live trace",
+      "version": "2026-12-12",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/cand.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 0
+    }
+  ]
+}
