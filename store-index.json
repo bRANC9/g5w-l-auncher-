@@ -31,31 +31,64 @@
       ]
     },
     {
-      "detail": "EV · preconditioning · charge door",
       "id": "battery",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "size": 0,
       "title": "Battery",
+      "detail": "EV · preconditioning · charge door",
+      "page": "BatteryPage.qml",
+      "version": "2026-12-12",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/battery.zip",
-      "version": "2026-12-12"
+      "sha256": "c156c305f95a212991b9d639f3a4977ccb968d662a73eb2c77414bbcd0134db1",
+      "size": 255544,
+      "releases": [
+        {
+          "version": "2026-12-12",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/battery.zip",
+          "sha256": "c156c305f95a212991b9d639f3a4977ccb968d662a73eb2c77414bbcd0134db1",
+          "size": 255544,
+          "notes": "EV battery status, preconditioning and charge-door controls."
+        }
+      ]
     },
     {
-      "detail": "Signals · frames · live trace",
       "id": "cand",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "size": 0,
       "title": "CAN monitor",
+      "detail": "Signals · frames · live trace",
+      "page": "CanPage.qml",
+      "version": "2026-12-12",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/cand.zip",
-      "version": "2026-12-12"
+      "sha256": "89080952a7d7a33f4d6ad77a6880353c93cf09dde070e9090df5ec5fbf3bd3e2",
+      "size": 107428,
+      "releases": [
+        {
+          "version": "2026-12-12",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/cand.zip",
+          "sha256": "89080952a7d7a33f4d6ad77a6880353c93cf09dde070e9090df5ec5fbf3bd3e2",
+          "size": 107428,
+          "notes": "CAN monitor: signals, frames and live trace."
+        }
+      ]
     },
     {
-      "detail": "Parked engine sound",
       "id": "fake-engine",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "size": 0,
       "title": "Fake Engine",
+      "detail": "Parked engine sound",
+      "page": "FakeEnginePage.qml",
+      "version": "2026-12-12",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/fake-engine.zip",
-      "version": "2026-12-12"
+      "sha256": "152568290755a4e371dc8531c7ba3d7a0b05ecf69707847bea818629f1f3bc55",
+      "size": 191346,
+      "releases": [
+        {
+          "version": "2026-12-12",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/fake-engine.zip",
+          "sha256": "152568290755a4e371dc8531c7ba3d7a0b05ecf69707847bea818629f1f3bc55",
+          "size": 191346,
+          "notes": "Parked NDG-derived engine sound synth (localhost daemon)."
+        }
+      ]
     },
     {
       "id": "launcher",
@@ -86,13 +119,24 @@
       ]
     },
     {
-      "detail": "Settings & tweaks",
       "id": "tweaks",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "size": 0,
       "title": "Tweaks",
+      "detail": "Settings & tweaks",
+      "page": "TweaksPage.qml",
+      "version": "2026-12-12",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks.zip",
-      "version": "2026-12-12"
+      "sha256": "a585a964fb8a8a0e21be58185b78d9e25c9cb57e6504f75129936c726f81825e",
+      "size": 754858,
+      "releases": [
+        {
+          "version": "2026-12-12",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks.zip",
+          "sha256": "a585a964fb8a8a0e21be58185b78d9e25c9cb57e6504f75129936c726f81825e",
+          "size": 754858,
+          "notes": "Head-unit tweaks and settings, including the Restart tile."
+        }
+      ]
     },
     {
       "id": "wifi",
