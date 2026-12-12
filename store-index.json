@@ -7,11 +7,19 @@
       "title": "Ambient",
       "detail": "Reactive ambient light",
       "page": "AmbientPage.qml",
-      "version": "2026-12-12",
+      "version": "2026-12-12.2",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/ambient.zip",
-      "sha256": "a79c093227c1485b302d50a4dd2e18067c897962d272db31466670e483c77bf6",
-      "size": 1852880,
+      "sha256": "0d4aadb7d495dbba4f935884092e962a114b21410c9450fdec8b5851acc76347",
+      "size": 1853370,
       "releases": [
+        {
+          "version": "2026-12-12.2",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/ambient.zip",
+          "sha256": "0d4aadb7d495dbba4f935884092e962a114b21410c9450fdec8b5851acc76347",
+          "size": 1853370,
+          "notes": "SINON payload.sh entry added; luce-based ambient lighting."
+        },
         {
           "version": "2026-12-12",
           "date": "2026-12-12",
@@ -54,11 +62,19 @@
       "title": "SCOURGE Launcher",
       "detail": "App hub + App Store daemon",
       "page": "AppStorePage.qml",
-      "version": "2026-12-12",
+      "version": "2026-12-12.2",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher.zip",
-      "sha256": "525371a6703c7ccaba1421c487d2e03f2092746295cca10c08e7f8ab5a141de4",
-      "size": 574662,
+      "sha256": "c443168add01a2873eb77c64ea904d81a79ee95b9e6400f2444833ee0d6b4cf8",
+      "size": 575152,
       "releases": [
+        {
+          "version": "2026-12-12.2",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher.zip",
+          "sha256": "c443168add01a2873eb77c64ea904d81a79ee95b9e6400f2444833ee0d6b4cf8",
+          "size": 575152,
+          "notes": "SINON payload.sh entry added (USB/SINON bootstrap shim); self-update safe daemon install."
+        },
         {
           "version": "2026-12-12",
           "date": "2026-12-12",
@@ -83,11 +99,19 @@
       "title": "Wi-Fi",
       "detail": "Client · AP · CarPlay radio",
       "page": "WifiPage.qml",
-      "version": "2026-12-12",
+      "version": "2026-12-12.2",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi.zip",
-      "sha256": "312df3d968c7b34e6c267317c0fbaf9b433edf48abde82e4a4bb7e849339890b",
-      "size": 1247679,
+      "sha256": "d47af2a1c388cb9cec645df1434b11cfa47de85f86d2616c02ed792e8f8dde68",
+      "size": 1248209,
       "releases": [
+        {
+          "version": "2026-12-12.2",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi.zip",
+          "sha256": "d47af2a1c388cb9cec645df1434b11cfa47de85f86d2616c02ed792e8f8dde68",
+          "size": 1248209,
+          "notes": "SINON payload.sh entry added; Wi-Fi client/AP + SSH, Wireless AA entry points."
+        },
         {
           "version": "2026-12-12",
           "date": "2026-12-12",
@@ -103,11 +127,19 @@
       "title": "Android Auto (wireless)",
       "detail": "Wireless AA bootstrap — needs the Wi-Fi AP",
       "page": "",
-      "version": "2026-12-12",
+      "version": "2026-12-12.2",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/aa.zip",
-      "sha256": "c0aa151616de182c569200bf33abb84b9af4b9c78216347c7a66ccf2ac1c50ff",
-      "size": 64521,
+      "sha256": "1b90a88786d3916a6ba48d2b2c3e5b874deeb7a3c6be50dbb6c36de2ada203e0",
+      "size": 65011,
       "releases": [
+        {
+          "version": "2026-12-12.2",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/aa.zip",
+          "sha256": "1b90a88786d3916a6ba48d2b2c3e5b874deeb7a3c6be50dbb6c36de2ada203e0",
+          "size": 65011,
+          "notes": "SINON payload.sh entry added; dormant AA bootstrap, arm with aa_arm."
+        },
         {
           "version": "2026-12-12",
           "date": "2026-12-12",
