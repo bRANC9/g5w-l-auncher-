@@ -117,11 +117,19 @@
       "detail": "Settings & tweaks",
       "page": "TweaksPage.qml",
       "icon": "file:///app/share/AppHomeScreen/tweaks/tweaks_icon_n.png",
-      "version": "2026-12-12.5",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.5.zip",
-      "sha256": "4f3e222399e3ef92bb512734909462f724671022e089e207b60f0c89d0934d63",
-      "size": 1236817,
+      "version": "2026-12-12.6",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.6.zip",
+      "sha256": "6393ffbc3613a1924ae2c69ead2c8365b7fe89c784aa6e9af76424c70a82bc0c",
+      "size": 1236896,
       "releases": [
+        {
+          "version": "2026-12-12.6",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.6.zip",
+          "sha256": "6393ffbc3613a1924ae2c69ead2c8365b7fe89c784aa6e9af76424c70a82bc0c",
+          "size": 1236896,
+          "notes": "Full-page dark background (header readable in day theme), grouped settings cards."
+        },
         {
           "version": "2026-12-12.5",
           "date": "2026-12-12",
