@@ -131,18 +131,19 @@
       "title": "Tweaks",
       "detail": "Settings & tweaks",
       "page": "TweaksPage.qml",
+      "icon": "file:///app/share/AppHomeScreen/tweaks/tweaks_icon_n.png",
       "version": "2026-12-12",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks.zip",
-      "sha256": "a585a964fb8a8a0e21be58185b78d9e25c9cb57e6504f75129936c726f81825e",
-      "size": 754858,
+      "sha256": "a419b278f7064e8996a2459d65689240793c3eeb1ddff0fe1d7543a2224fbcd2",
+      "size": 759820,
       "releases": [
         {
           "version": "2026-12-12",
           "date": "2026-12-12",
           "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks.zip",
-          "sha256": "a585a964fb8a8a0e21be58185b78d9e25c9cb57e6504f75129936c726f81825e",
-          "size": 754858,
-          "notes": "Head-unit tweaks and settings, including the Restart tile."
+          "sha256": "a419b278f7064e8996a2459d65689240793c3eeb1ddff0fe1d7543a2224fbcd2",
+          "size": 759820,
+          "notes": "Tweaks with fastboot (Tier 1): Qt V4 JIT on, AppLauncher group config, async home pages. Reversible via restore."
         }
       ]
     },
