@@ -50,13 +50,24 @@
       "version": "2026-12-12"
     },
     {
-      "detail": "App hub + App Store daemon",
       "id": "launcher",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "size": 0,
       "title": "SCOURGE Launcher",
+      "detail": "App hub + App Store daemon",
+      "page": "AppStorePage.qml",
+      "version": "2026-12-12",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher.zip",
-      "version": "2026-12-12"
+      "sha256": "525371a6703c7ccaba1421c487d2e03f2092746295cca10c08e7f8ab5a141de4",
+      "size": 574662,
+      "releases": [
+        {
+          "version": "2026-12-12",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher.zip",
+          "sha256": "525371a6703c7ccaba1421c487d2e03f2092746295cca10c08e7f8ab5a141de4",
+          "size": 574662,
+          "notes": "USB bootstrap + store self-update: hub, App Store page and store daemon."
+        }
+      ]
     },
     {
       "detail": "Settings & tweaks",
@@ -68,13 +79,44 @@
       "version": "2026-12-12"
     },
     {
-      "detail": "Client · AP · CarPlay radio",
       "id": "wifi",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "size": 0,
       "title": "Wi-Fi",
+      "detail": "Client · AP · CarPlay radio",
+      "page": "WifiPage.qml",
+      "version": "2026-12-12",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi.zip",
-      "version": "2026-12-12"
+      "sha256": "312df3d968c7b34e6c267317c0fbaf9b433edf48abde82e4a4bb7e849339890b",
+      "size": 1247679,
+      "releases": [
+        {
+          "version": "2026-12-12",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi.zip",
+          "sha256": "312df3d968c7b34e6c267317c0fbaf9b433edf48abde82e4a4bb7e849339890b",
+          "size": 1247679,
+          "notes": "Wi-Fi client/AP with SSH on 2222; Wireless Android Auto entry points in the Projection page (needs the aa package too)."
+        }
+      ]
+    },
+    {
+      "id": "aa",
+      "title": "Android Auto (wireless)",
+      "detail": "Wireless AA bootstrap — needs the Wi-Fi AP",
+      "page": "",
+      "version": "2026-12-12",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/aa.zip",
+      "sha256": "c0aa151616de182c569200bf33abb84b9af4b9c78216347c7a66ccf2ac1c50ff",
+      "size": 64521,
+      "releases": [
+        {
+          "version": "2026-12-12",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/aa.zip",
+          "sha256": "c0aa151616de182c569200bf33abb84b9af4b9c78216347c7a66ccf2ac1c50ff",
+          "size": 64521,
+          "notes": "Dormant AA Bluetooth bootstrap payload; arm with the aa_arm marker per docs/30."
+        }
+      ]
     }
   ]
 }

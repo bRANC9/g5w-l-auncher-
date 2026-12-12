@@ -47,8 +47,15 @@ make_store_index.py and committing the updated index in the g5w repo
                     "url": "https://github.com/.../wifi.zip",
                     "sha256": "<hex>", "size": 1234567}]}
 
-Build an entry with scripts/make_store_index.py --app <pkg>.app --zip
-<pkg>.zip --url <release-url>.
+Each package entry also carries a releases array (newest first:
+version, date, url, sha256, size, notes).  The top-level
+version/url/sha256/size mirror the newest release for older daemons.
+The App Store page expands a package into its releases with dates and
+change notes; installing sends {id, version} and the daemon installs
+exactly that release (downgrades included).  Add releases with
+scripts/make_store_index.py --add-release semantics (see the script
+docstring); registering a package end to end is a pull request to
+bRANC9/g5w-l-auncher — see REGISTERING.md in that repository.
 
 ## Trust model
 
@@ -69,3 +76,17 @@ may fail certificate verification on the car; store.conf (written by the
 launcher installer to /rw_data/launcher/store.conf, keys INDEX_URL,
 WORK_DIR, PORT) can point at any http(s) or file:// mirror meanwhile.
 A failed download surfaces as a job error state, never a half-install.
+
+## USB bootstrap and self-update
+
+The launcher itself installs from a pendrive exactly like a store
+install: unzip launcher.zip onto the stick root (run_stuff.sh and
+payload/ at the top level) and plug it in — the installer puts the hub
+pages, tile and store daemon on the unit.  From then on the store
+updates itself: a newer launcher release installed through the App
+Store replaces the hub files and the daemon binary (via temp-file +
+rename, safe while the old daemon runs) and restarts the service; the
+UI picks the new pages up at the next deferred UI restart.  The same
+zip is the store-v1 release asset for already-running units.  Wi-Fi
+(including its SSH server) ships as the wifi package; Wireless Android
+Auto adds the aa package on top of its AP.
