@@ -55,11 +55,19 @@
       "title": "CAN monitor",
       "detail": "Signals · frames · live trace",
       "page": "CanPage.qml",
-      "version": "2026-12-12",
+      "version": "2026-12-12.2",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/cand.zip",
-      "sha256": "89080952a7d7a33f4d6ad77a6880353c93cf09dde070e9090df5ec5fbf3bd3e2",
-      "size": 107428,
+      "sha256": "c0a5e8f54f7cfd5f2153a72d1ad6ff6c430c21713f362aad2dc4effe43e2c3ee",
+      "size": 113660,
       "releases": [
+        {
+          "version": "2026-12-12.2",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/cand.zip",
+          "sha256": "c0a5e8f54f7cfd5f2153a72d1ad6ff6c430c21713f362aad2dc4effe43e2c3ee",
+          "size": 113660,
+          "notes": "CAN monitor with the Campaign tab: grouped step list, per-step markers, campaign report (cand --mode campaign)."
+        },
         {
           "version": "2026-12-12",
           "date": "2026-12-12",
