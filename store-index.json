@@ -3,16 +3,26 @@
   "note": "Placeholder digests: publish each zip (see README) and fill sha256/size with make_store_index.py before installs work.",
   "packages": [
     {
-      "detail": "Reactive ambient light",
       "id": "ambient",
+      "title": "Ambient",
+      "detail": "Reactive ambient light",
+      "version": "2026-12-12",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/ambient.zip",
       "sha256": "a79c093227c1485b302d50a4dd2e18067c897962d272db31466670e483c77bf6",
       "size": 1852880,
-      "title": "Ambient",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/ambient.zip",
-      "version": "2026-12-12"
+      "releases": [
+        {
+          "version": "2026-12-12",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/ambient.zip",
+          "sha256": "a79c093227c1485b302d50a4dd2e18067c897962d272db31466670e483c77bf6",
+          "size": 1852880,
+          "notes": "Initial store release of the luce-based ambient app: daemon, page, upstream icon."
+        }
+      ]
     },
     {
-      "detail": "EV \u00b7 preconditioning \u00b7 charge door",
+      "detail": "EV · preconditioning · charge door",
       "id": "battery",
       "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
       "size": 0,
@@ -21,7 +31,7 @@
       "version": "2026-12-12"
     },
     {
-      "detail": "Signals \u00b7 frames \u00b7 live trace",
+      "detail": "Signals · frames · live trace",
       "id": "cand",
       "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
       "size": 0,
@@ -57,7 +67,7 @@
       "version": "2026-12-12"
     },
     {
-      "detail": "Client \u00b7 AP \u00b7 CarPlay radio",
+      "detail": "Client · AP · CarPlay radio",
       "id": "wifi",
       "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
       "size": 0,
