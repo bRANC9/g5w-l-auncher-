@@ -43,7 +43,7 @@
 #define STORE_CONF_DFLT "/rw_data/launcher/store.conf"
 #define STORE_WORK_DFLT "/rw_data/launcher/store"
 #define STORE_INDEX_URL_DFLT \
-    "https://github.com/bRANC9/hkg_SCOURGE/releases/latest/download/store-index.json"
+    "https://branc9.github.io/g5w-l-auncher-/store-index.json"
 
 static volatile sig_atomic_t g_stop;
 static void on_stop_signal(int sig) { (void)sig; g_stop = 1; }
