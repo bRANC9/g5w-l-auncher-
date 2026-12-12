@@ -117,11 +117,19 @@
       "detail": "Settings & tweaks",
       "page": "TweaksPage.qml",
       "icon": "file:///app/share/AppHomeScreen/tweaks/tweaks_icon_n.png",
-      "version": "2026-12-12.4",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.4.zip",
-      "sha256": "78b3e70d7ef8f526d766584ec616edda48c33814f3d0ec573478f907be6046ec",
-      "size": 1236798,
+      "version": "2026-12-12.5",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.5.zip",
+      "sha256": "4f3e222399e3ef92bb512734909462f724671022e089e207b60f0c89d0934d63",
+      "size": 1236817,
       "releases": [
+        {
+          "version": "2026-12-12.5",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.5.zip",
+          "sha256": "4f3e222399e3ef92bb512734909462f724671022e089e207b60f0c89d0934d63",
+          "size": 1236817,
+          "notes": "Design refresh: grouped Night mode and Startup cards, STheme v2 tokens, aligned header."
+        },
         {
           "version": "2026-12-12.4",
           "date": "2026-12-12",
