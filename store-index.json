@@ -88,11 +88,19 @@
       "detail": "App hub + App Store daemon",
       "page": "AppStorePage.qml",
       "icon": "file:///app/share/AppHomeScreen/launcher/store_icon_n.png",
-      "version": "2026-12-12.3",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher-2026-12-12.3.zip",
-      "sha256": "ee19ce03d13f182a16b0a3e4e123b595f7cc733f321bb149628f754da2c84823",
-      "size": 578666,
+      "version": "2026-12-12.4",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher-2026-12-12.4.zip",
+      "sha256": "4974d4a615c1c04313c3fc998c20c7c2d4cada7425ac229e5215c2f963d21a8c",
+      "size": 578696,
       "releases": [
+        {
+          "version": "2026-12-12.4",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/launcher-2026-12-12.4.zip",
+          "sha256": "4974d4a615c1c04313c3fc998c20c7c2d4cada7425ac229e5215c2f963d21a8c",
+          "size": 578696,
+          "notes": "Fix: ScourgeAppsPage theme declaration (chevron colour follows the vendor theme)."
+        },
         {
           "version": "2026-12-12.3",
           "date": "2026-12-12",
@@ -117,11 +125,19 @@
       "detail": "Settings & tweaks",
       "page": "TweaksPage.qml",
       "icon": "file:///app/share/AppHomeScreen/tweaks/tweaks_icon_n.png",
-      "version": "2026-12-12.6",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.6.zip",
-      "sha256": "6393ffbc3613a1924ae2c69ead2c8365b7fe89c784aa6e9af76424c70a82bc0c",
-      "size": 1236896,
+      "version": "2026-12-12.7",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.7.zip",
+      "sha256": "0f13e6cd5fd8cdd63dfd267d824c1da599ba2fc621d0376122873a5203b9fb78",
+      "size": 1236921,
       "releases": [
+        {
+          "version": "2026-12-12.7",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.7.zip",
+          "sha256": "0f13e6cd5fd8cdd63dfd267d824c1da599ba2fc621d0376122873a5203b9fb78",
+          "size": 1236921,
+          "notes": "Fix: missing STheme declaration made card texts resolve to the dark fallback in day theme (invisible text). Grouped layout unchanged."
+        },
         {
           "version": "2026-12-12.6",
           "date": "2026-12-12",
@@ -170,11 +186,19 @@
       "detail": "Client · AP · CarPlay radio",
       "page": "WifiPage.qml",
       "icon": "file:///app/share/AppHomeScreen/wifi/wifi_icon_n.png",
-      "version": "2026-12-12.3",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi-2026-12-12.3.zip",
-      "sha256": "85cf37b7c730d616f50947f2e1965e8e8a11a9560667d490e3c2a0f8f1cc2f75",
-      "size": 1248408,
+      "version": "2026-12-12.4",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi-2026-12-12.4.zip",
+      "sha256": "8f3e3cca84d70ffd64dfec262a2346db29b2c6c123bf9942fa136c1cf51c64b2",
+      "size": 1248433,
       "releases": [
+        {
+          "version": "2026-12-12.4",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/wifi-2026-12-12.4.zip",
+          "sha256": "8f3e3cca84d70ffd64dfec262a2346db29b2c6c123bf9942fa136c1cf51c64b2",
+          "size": 1248433,
+          "notes": "Fix: missing STheme declaration in WifiTile (theme tokens now resolve)."
+        },
         {
           "version": "2026-12-12.3",
           "date": "2026-12-12",
