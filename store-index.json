@@ -6,6 +6,7 @@
       "id": "ambient",
       "title": "Ambient",
       "detail": "Reactive ambient light",
+      "page": "AmbientPage.qml",
       "version": "2026-12-12",
       "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/ambient.zip",
       "sha256": "a79c093227c1485b302d50a4dd2e18067c897962d272db31466670e483c77bf6",
