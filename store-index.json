@@ -124,11 +124,19 @@
       "detail": "Settings & tweaks",
       "page": "TweaksPage.qml",
       "icon": "file:///app/share/AppHomeScreen/tweaks/tweaks_icon_n.png",
-      "version": "2026-12-12.2",
-      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.2.zip",
-      "sha256": "a419b278f7064e8996a2459d65689240793c3eeb1ddff0fe1d7543a2224fbcd2",
-      "size": 759820,
+      "version": "2026-12-12.3",
+      "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.3.zip",
+      "sha256": "ca9edbc38ece5489e8e0014401a207c59544e4cb108b8498bdb1fd5d6aea8cee",
+      "size": 1236734,
       "releases": [
+        {
+          "version": "2026-12-12.3",
+          "date": "2026-12-12",
+          "url": "https://github.com/bRANC9/hkg_SCOURGE/releases/download/store-v1/tweaks-2026-12-12.3.zip",
+          "sha256": "ca9edbc38ece5489e8e0014401a207c59544e4cb108b8498bdb1fd5d6aea8cee",
+          "size": 1236734,
+          "notes": "Fastboot toggle in the Tweaks app (daemon applies/reverts Tier-1 patches live); installer applies by default."
+        },
         {
           "version": "2026-12-12.2",
           "date": "2026-12-12",
